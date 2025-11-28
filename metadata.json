@@ -1,0 +1,7 @@
+{
+  "name": "Nano Banana Editor",
+  "description": "An AI-powered multi-modal playground featuring Image Editing, Video Generation, Live Audio, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
